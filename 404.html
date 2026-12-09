@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plumo</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="/assets/logo.svg">
+  <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+  <!-- GitHub Pages serves this page for every unknown address, including invite links
+       (/join/<token>). With Plumo installed, iOS opens those links in the app before this
+       page ever loads (see /.well-known/apple-app-site-association). -->
+  <main>
+    <img class="logo" src="/assets/logo.svg" alt="">
+    <h1 class="wordmark"><span class="speed" aria-hidden="true"><i style="width:34px"></i><i style="width:56px"></i><i style="width:24px"></i></span><span class="word">Plumo</span></h1>
+
+    <section class="card" id="invite" hidden>
+      <h2>You're invited to a league</h2>
+      <p>Your organizer invited you to join their badminton league on Plumo.</p>
+      <p>1. Install Plumo on your iPhone.<br>2. Come back to this message and tap the link again, or tap the button below.</p>
+      <a class="button" id="open" href="/">Open in Plumo</a>
+      <p class="small">This link is for you only and works once. If it doesn't work any more, ask your organizer for a new one.</p>
+    </section>
+
+    <section class="card" id="missing" hidden>
+      <h2>Page not found</h2>
+      <p>There's nothing at this address. <a href="/">Go to the Plumo home page</a>.</p>
+    </section>
+  </main>
+  <footer>© Plumo · <a href="/">plumo.club</a></footer>
+  <script>
+    // /join/<token>: tokens are 32 hex characters.
+    var m = location.pathname.match(/^\/join\/([0-9a-fA-F]{32})\/?$/);
+    if (m) {
+      document.getElementById("open").href = "plumo://join/" + m[1].toLowerCase();
+      document.getElementById("invite").hidden = false;
+      document.title = "Join a league on Plumo";
+    } else {
+      document.getElementById("missing").hidden = false;
+    }
+  </script>
+</body>
+</html>

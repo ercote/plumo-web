@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["QJQKX982W8.com.ercote.badminton"],
+        "components": [
+          { "/": "/join/*", "comment": "Invite links: open the app to join a league" }
+        ]
+      }
+    ]
+  }
+}
