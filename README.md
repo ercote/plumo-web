@@ -2,9 +2,7 @@
 
 The website for Plumo, served by GitHub Pages.
 
-- `/.well-known/apple-app-site-association`: lets iOS open `https://plumo.club/join/<token>`
-  invite links directly in the app (app ID `QJQKX982W8.com.ercote.badminton`).
-- `404.html`: GitHub Pages serves it for every unknown address, so it doubles as the
-  invite page for people who don't have the app yet.
-- `.nojekyll`: without it, Jekyll would skip the `.well-known` folder.
+- `index.html`: what Plumo is, and what to do with a `.plumo` file.
+- `404.html`: GitHub Pages serves it for every unknown address.
+- `.nojekyll`: the files are served as they are, without Jekyll.
 - `assets/LilitaOne-Regular.ttf`: the wordmark font (SIL Open Font License, `assets/LilitaOne-OFL.txt`).
