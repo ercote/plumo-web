@@ -1,10 +1,15 @@
 # plumo.club
 
-The website for Plumo, served by GitHub Pages.
+The website for Plumo, an iPhone app: what it is, support and privacy, in English and French. The App Store
+links to it. Plain HTML served by GitHub Pages, behind Cloudflare; no scripts, no build step.
 
-- `/.well-known/apple-app-site-association`: lets iOS open `https://plumo.club/join/<token>`
-  invite links directly in the app (app ID `QJQKX982W8.com.ercote.badminton`).
-- `404.html`: GitHub Pages serves it for every unknown address, so it doubles as the
-  invite page for people who don't have the app yet.
-- `.nojekyll`: without it, Jekyll would skip the `.well-known` folder.
-- `assets/LilitaOne-Regular.ttf`: the wordmark font (SIL Open Font License, `assets/LilitaOne-OFL.txt`).
+| Page | English | French |
+|---|---|---|
+| Home and support | `/` | `/fr/` |
+| Privacy | `/privacy/` | `/fr/confidentialite/` |
+
+Change both languages together, and the date on the privacy pages when they change. After changing
+`assets/site.css`, raise the `?v=` number in every page so Cloudflare serves the new one.
+
+`hello@plumo.club` is forwarded by Cloudflare Email Routing. The wordmark font is Lilita One (SIL Open Font
+License, `assets/LilitaOne-OFL.txt`).

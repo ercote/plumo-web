@@ -84,20 +84,9 @@ main {
 .card p { margin: 0 0 12px; }
 .card p:last-child { margin-bottom: 0; }
 
-.button {
-  display: block;
-  text-align: center;
-  padding: 15px 20px;
-  border-radius: 14px;
-  font-weight: 600;
-  text-decoration: none;
-  background: var(--court);
-  color: #fff;
-  margin: 16px 0 8px;
-}
-@media (prefers-color-scheme: dark) { .button { color: #07140e; } }
-
-.small { font-size: 14px; color: var(--muted); }
+a { color: var(--court); }
+main > h1:not(.wordmark) { margin: 16px 0 4px; font-size: 34px; }
+.small-logo { width: 64px; height: 64px; }
 
 footer { padding: 24px; font-size: 13px; color: var(--muted); }
 footer a { color: inherit; }
